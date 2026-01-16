@@ -1,0 +1,57 @@
+# גרר גבי — Generative Engine Optimization Map
+
+> A שירותי חירום ורכב business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-f536a712.zappy5.app
+שירותי גרירה מהירים ומקצועיים באיזור המרכז. זמינים 24 שעות ביממה לכל חירום. התקשרו עכשיו!
+
+### שירותים
+https://-f536a712.zappy5.app/services
+מגוון שירותי גרירה מקצועיים: גרירת רכב פרטי, רכב מסחרי, חילוץ רכבים, גרירה למרחקים ארוכים ועוד. זמינים 24/7.
+
+### אודות
+https://-f536a712.zappy5.app/about
+הכירו את גרר גבי - מובילים בתחום שירותי הגרירה באיזור המרכז. ניסיון רב שנים, צוות מקצועי וזמינות 24/7.
+
+### צור קשר
+https://-f536a712.zappy5.app/contact
+צרו קשר עם גרר גבי לשירותי גרירה מקצועיים באיזור המרכז. זמינים 24/7 למענה מהיר. התקשרו עכשיו!
+
+## Legal & Policy
+
+### Privacy Policy
+https://-f536a712.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-f536a712.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-f536a712.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About גרר גבי
+גרר גבי is a business in the שירותי חירום ורכב industry.
+
+## Target Audience
+נהגים באיזור המרכז
+
+## Industry
+שירותי חירום ורכב
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-f536a712.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-f536a712.zappy5.app/robots.txt
